@@ -1,4 +1,4 @@
-#MicroXplorer Configuration settings - do not modify
+﻿#MicroXplorer Configuration settings - do not modify
 CAD.formats=
 CAD.pinconfig=
 CAD.provider=
@@ -95,8 +95,8 @@ ProjectManager.MainLocation=Core/Src
 ProjectManager.NoMain=false
 ProjectManager.PreviousToolchain=
 ProjectManager.ProjectBuild=false
-ProjectManager.ProjectFileName=homrwork3_task2.ioc
-ProjectManager.ProjectName=homrwork3_task2
+ProjectManager.ProjectFileName=homework3_task2.ioc
+ProjectManager.ProjectName=homework3_task2
 ProjectManager.ProjectStructure=
 ProjectManager.RegisterCallBack=
 ProjectManager.StackSize=0x400
