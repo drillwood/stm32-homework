@@ -1,0 +1,22 @@
+--cpu Cortex-M3
+"task3_a\startup_stm32f103xb.o"
+"task3_a\main.o"
+"task3_a\stm32f1xx_it.o"
+"task3_a\stm32f1xx_hal_msp.o"
+"task3_a\stm32f1xx_hal_gpio_ex.o"
+"task3_a\stm32f1xx_hal_can.o"
+"task3_a\stm32f1xx_hal.o"
+"task3_a\stm32f1xx_hal_rcc.o"
+"task3_a\stm32f1xx_hal_rcc_ex.o"
+"task3_a\stm32f1xx_hal_gpio.o"
+"task3_a\stm32f1xx_hal_dma.o"
+"task3_a\stm32f1xx_hal_cortex.o"
+"task3_a\stm32f1xx_hal_pwr.o"
+"task3_a\stm32f1xx_hal_flash.o"
+"task3_a\stm32f1xx_hal_flash_ex.o"
+"task3_a\stm32f1xx_hal_exti.o"
+"task3_a\system_stm32f1xx.o"
+--strict --scatter "task3_A\task3_A.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "task3_A.map" -o task3_A\task3_A.axf
